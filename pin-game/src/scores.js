@@ -27,7 +27,7 @@ export async function saveScore(name, pinpointScore, mascotScore) {
   }
 }
 
-export async function getLeaderboard(max = 20) {
+export async function getLeaderboard(max = 30) {
   try {
     const res = await fetch(`${API_URL}/${BIN_ID}`, {
       headers: {
